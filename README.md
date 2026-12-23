@@ -22,5 +22,13 @@ Settings in that file override the shared ones.
 - Updates pre-commit hooks, which Renovate skips by default.
 - Waits 7 days after a release before updating to it.
 - Refreshes lockfiles regularly.
+- Merges minor, patch, pin and digest updates, and lockfile refreshes, once
+  the required checks pass. Major updates wait for a review, and so do minor
+  updates to 0.x versions.
+
+Automerge uses GitHub's auto-merge, so turn on "Allow auto-merge" in the
+repository settings. If the default branch requires a review, install the
+[renovate-approve](https://github.com/apps/renovate-approve) app on the
+repository. It approves only the Renovate PRs that are set to automerge.
 
 Changes to `default.json` on the default branch apply to every repository that uses it.
