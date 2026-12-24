@@ -25,6 +25,9 @@ Settings in that file override the shared ones.
 - Merges minor, patch, pin and digest updates, and lockfile refreshes, once
   the required checks pass. Major updates wait for a review, and so do minor
   updates to 0.x versions.
+- Titles the PRs that update the
+  [copier-python](https://github.com/FlavioAmurrioCS/copier-python) template
+  with the template's name, such as `Update copier-python template to v0.2.2`.
 
 Automerge uses GitHub's auto-merge, so turn on "Allow auto-merge" in the
 repository settings. If the default branch requires a review, install the
