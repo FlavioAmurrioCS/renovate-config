@@ -13,6 +13,13 @@
       "description": "Merge non-major updates once the required checks pass",
       "matchUpdateTypes": ["minor", "patch", "pin", "digest", "lockFileMaintenance"],
       "automerge": true
+    },
+    {
+      "description": "Name copier-python template updates after the template, not its URL",
+      "matchManagers": ["copier"],
+      "matchPackageNames": ["https://github.com/FlavioAmurrioCS/copier-python.git"],
+      "commitMessageTopic": "copier-python template",
+      "branchTopic": "copier-python-template"
     }
   ]
 }
