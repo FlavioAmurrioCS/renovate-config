@@ -1,0 +1,16 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "github>FlavioAmurrioCS/renovate-config",
+    "customManagers:githubActionsVersions"
+  ],
+  "enabledManagers": ["copier", "custom.regex", "github-actions", "mise", "pre-commit"],
+  "gitIgnoredAuthors": ["41898282+github-actions[bot]@users.noreply.github.com"],
+  "packageRules": [
+    {
+      "description": "Renovate releases several times a week",
+      "matchDepNames": ["renovate"],
+      "extends": ["schedule:monthly"]
+    }
+  ]
+}
