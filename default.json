@@ -20,6 +20,11 @@
       "matchPackageNames": ["https://github.com/FlavioAmurrioCS/copier-python.git"],
       "commitMessageTopic": "copier-python template",
       "branchTopic": "copier-python-template"
+    },
+    {
+      "description": "Update system-hooks in mise and its pre-commit hook in one PR, so the versions match",
+      "matchDepNames": ["pypi:system-hooks", "FlavioAmurrioCS/system-hooks"],
+      "groupName": "system-hooks"
     }
   ]
 }
