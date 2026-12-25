@@ -23,8 +23,9 @@ Settings in that file override the shared ones.
 - Waits 7 days after a release before updating to it.
 - Refreshes lockfiles regularly.
 - Merges minor, patch, pin and digest updates, and lockfile refreshes, once
-  the required checks pass. Major updates wait for a review, and so do minor
-  updates to 0.x versions.
+  the required checks pass. That includes minor updates to 0.x versions, such
+  as a copier-python template release, even though SemVer allows breaking
+  changes there. Major updates wait for a review.
 - Titles the PRs that update the
   [copier-python](https://github.com/FlavioAmurrioCS/copier-python) template
   with the template's name, such as `Update copier-python template to v0.2.2`.
