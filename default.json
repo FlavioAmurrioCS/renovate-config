@@ -25,6 +25,15 @@
       "description": "Update system-hooks in mise and its pre-commit hook in one PR, so the versions match",
       "matchDepNames": ["pypi:system-hooks", "FlavioAmurrioCS/system-hooks"],
       "groupName": "system-hooks"
+    },
+    {
+      "description": "Wait less for my own releases. Not under 1 day: mise can't lock a pypi: tool that new",
+      "matchDepNames": [
+        "FlavioAmurrioCS/**",
+        "https://github.com/FlavioAmurrioCS/**",
+        "pypi:system-hooks"
+      ],
+      "minimumReleaseAge": "2 days"
     }
   ]
 }

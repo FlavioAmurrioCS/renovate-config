@@ -20,7 +20,10 @@ Settings in that file override the shared ones.
 - Starts from Renovate's recommended settings.
 - Pins GitHub Actions to commit hashes.
 - Updates pre-commit hooks, which Renovate skips by default.
-- Waits 7 days after a release before updating to it.
+- Waits 7 days after a release before updating to it, or 2 days for my own
+  repositories' releases. A change that goes through several of them would
+  otherwise wait 7 days at each step. Keep it above 1 day, since `mise lock`
+  can't lock a `pypi:` tool released in the last 24 hours.
 - Refreshes lockfiles regularly.
 - Merges minor, patch, pin and digest updates, and lockfile refreshes, once
   the required checks pass. That includes minor updates to 0.x versions, such
