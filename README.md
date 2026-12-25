@@ -28,6 +28,9 @@ Settings in that file override the shared ones.
 - Titles the PRs that update the
   [copier-python](https://github.com/FlavioAmurrioCS/copier-python) template
   with the template's name, such as `Update copier-python template to v0.2.2`.
+- Puts the [system-hooks](https://github.com/FlavioAmurrioCS/system-hooks)
+  updates for mise and for its pre-commit hook in one PR, since the hook
+  must run the version that mise installs.
 
 Automerge uses GitHub's auto-merge, so turn on "Allow auto-merge" in the
 repository settings. If the default branch requires a review, install the
