@@ -41,4 +41,19 @@ repository settings. If the default branch requires a review, install the
 [renovate-approve](https://github.com/apps/renovate-approve) app on the
 repository. It approves only the Renovate PRs that are set to automerge.
 
-Changes to `default.json` on the default branch apply to every repository that uses it.
+Changes to `default.json` on the default branch apply the next time
+Renovate runs on a repository that uses it.
+
+## Development
+
+`.config/mise/config.toml` pins the tools.
+
+```sh
+mise install
+mise run setup  # sync vale styles, install the git hooks
+mise run lint   # every pre-commit hook on every file
+```
+
+CI also runs Renovate's config validator on `default.json`. The setup comes from
+the `base` type of the
+[copier-python](https://github.com/FlavioAmurrioCS/copier-python) template.
