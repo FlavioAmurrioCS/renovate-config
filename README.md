@@ -1,5 +1,7 @@
 # renovate-config
 
+[![Tests](https://github.com/FlavioAmurrioCS/renovate-config/actions/workflows/main.yaml/badge.svg?branch=main)](https://github.com/FlavioAmurrioCS/renovate-config/actions/workflows/main.yaml?query=branch%3Amain)
+
 Shared [Renovate](https://docs.renovatebot.com/) settings for my repositories.
 
 ## Usage
