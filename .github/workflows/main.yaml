@@ -65,7 +65,7 @@ jobs:
           default.json .github/renovate.json
         env:
           # renovate: datasource=npm depName=renovate
-          RENOVATE_VERSION: 45.43.2
+          RENOVATE_VERSION: 45.51.3
   report:
     # Waits for every other job, so their results go into one comment, and
     # still reports when they fail. Its last step is the check main requires.
