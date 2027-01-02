@@ -31,7 +31,8 @@
       "matchDepNames": [
         "FlavioAmurrioCS/**",
         "https://github.com/FlavioAmurrioCS/**",
-        "pypi:system-hooks"
+        "pypi:system-hooks",
+        "pypi:uv-to-pipfile"
       ],
       "minimumReleaseAge": "2 days"
     }
